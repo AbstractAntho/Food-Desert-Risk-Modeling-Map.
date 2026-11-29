@@ -7,6 +7,7 @@ How can communities identify where low income and limited grocery access overlap
 The map also includes **three source-linked, AI-assisted action briefs**. Each gives residents a step they can take, proposes a pilot local leaders could evaluate, and suggests how to measure whether access improves.
 
 [View the notebook](notebook/food_access_analysis.ipynb) · [Reproduce the analysis and map](START_HERE.md)
+![County food access map with San Diego’s action brief open](food-access-map.png)
 
 ## Results
 
