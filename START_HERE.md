@@ -14,7 +14,13 @@ If that file is missing, go to the [USDA download page](https://ers.usda.gov/dat
 
 ## 2. Set up Python
 
-From the project folder, create and activate a virtual environment.
+**Requirements:** Python 3 and an internet connection for installing
+dependencies and downloading the county boundaries. Python 3.12 is
+recommended because the notebook was tested with that version.
+
+Check your Python version with `python3 --version` on macOS or Linux,
+or `py -3 --version` in Windows PowerShell. Then create and activate
+a virtual environment from the project folder.
 
 **macOS or Linux (Bash or Zsh)**
 
