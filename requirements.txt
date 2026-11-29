@@ -3,3 +3,4 @@ pandas
 scikit-learn
 matplotlib
 jupyterlab
+folium==0.20.0
